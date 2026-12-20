@@ -225,7 +225,7 @@ public final class GiveawayManager {
                         + "   " + String.format("%02d:%02d", seconds / 60, seconds % 60));
         for (UUID id : game.players()) {
             ServerPlayer p = server.getPlayerList().getPlayer(id);
-            if (p != null) p.displayClientMessage(bar, true);
+           if (p != null) p.sendOverlayMessage(bar);
         }
     }
 
